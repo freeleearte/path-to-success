@@ -1,0 +1,302 @@
+/* CSS BY Raphael Lee */
+
+/* IMPORTED FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kavoon&display=swap');
+
+/* CSS RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ROOT VARIABLES */
+
+:root {
+    --teal: #4CA7C0;
+    --purple: #484FB7;
+    --lavender: #6B8FE7;
+    --yellow: #E9BB57;
+    --pink: #D9526F;
+    --dark: #1E1E1E;
+    --white: #ffffff;
+}
+
+/* GLOBAL STYLES (mobile first/small) */
+
+body {
+    font-family: "Inter", sans-serif;
+    background: var(--lavender);
+    color: var(--white);
+    max-width: 450px;
+    margin: auto;
+    line-height: 1.5;
+}
+
+header {
+    background: var(--purple);
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-family: "Kavoon", serif;
+    font-size: 3em;
+}
+
+header p {
+    font-style: italic;
+    margin-top: .5rem;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: var(--yellow);
+    padding: 15px;
+}
+
+nav h2 {
+    color: var(--dark);
+    font-size: 1.5em;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 10px;
+    font-family: "Inter", sans-serif;
+}
+
+nav li {
+    background: white;
+    margin: 8px 0;
+}
+
+nav a {
+    color: var(--purple);
+    font-weight: bold;
+    display: block;
+    padding: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* MAIN */
+
+main {
+    background: var(--purple);
+}
+
+main>section {
+    /* margin-block: 15px;
+    margin-inline: 15px; */
+    padding: 15px;
+}
+
+/* main>section:first-child {
+    margin-top: 0;
+    padding-top: 15px;
+}
+
+main>section:last-child {
+    margin-bottom: 0;
+    padding-bottom: 15px;
+} */
+
+h2 {
+    font-family: "Kavoon", serif;
+    font-size: 2em;
+    margin-bottom: 8px;
+}
+
+h3 {
+    color: var(--yellow);
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+h4 {
+    color: var(--purple);
+    font-size: 1.15em;
+    margin-bottom: 8px;
+}
+
+/* SERVICE CARDS */
+
+article {
+    background: white;
+    color: var(--dark);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 14px 0;
+}
+
+article img {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+article p {
+    font-size: .9rem;
+}
+
+/* WHY CHOOSE US */
+#why {
+    background-color: var(--pink);
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.why-grid h3 {
+    color: var(--dark);
+}
+
+.why-grid article {
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    padding: 25px 10px;
+    min-height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.why-grid article:nth-child(1) {
+    background: var(--teal);
+}
+
+.why-grid article:nth-child(2) {
+    background: var(--lavender);
+}
+
+.why-grid article:nth-child(3) {
+    background: var(--yellow);
+}
+
+.why-grid article:nth-child(4) {
+    background: var(--white);
+}
+
+/* PRICING */
+
+#pricing section {
+    margin-bottom: 30px;
+}
+
+table {
+    width: 70%;
+    border-collapse: collapse;
+    background: #fff;
+    color: var(--dark);
+    margin-top: 10px;
+    overflow: hidden;
+    margin-inline: auto;
+    border: 2px solid var(--yellow);
+}
+
+th {
+    background: var(--yellow);
+    color: var(--dark);
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    border: 2px solid var(--yellow);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* CONTACT */
+
+#contact {
+    text-align: center;
+    background-color: var(--pink);
+}
+
+#contact h2 {
+    text-align: left;
+}
+
+#contact p {
+    margin: 15px 0 25px;
+    text-align: left;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background: var(--white);
+    color: var(--dark);
+    font-weight: 700;
+    padding: 20px 120px;
+    border-radius: 15px;
+    box-shadow: 5px 4px 2px var(--dark);
+    transition: .3s;
+}
+
+.button:hover {
+    background: var(--yellow);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--purple);
+    text-align: center;
+    padding-block: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 12px;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+/* SMALL POLISH */
+
+section {
+    scroll-margin-top: 25px;
+}
+
+article:hover {
+    transform: translateY(-3px);
+    transition: .25s;
+}
+
+nav a:hover {
+    background: var(--purple);
+    color: #fff;
+    transition: .25s;
+}
